@@ -1,6 +1,10 @@
 pipeline {
     agent any
 
+    tools {
+        maven 'Maven-3.9'
+    }
+
     environment {
         NEXUS_URL   = 'http://192.168.64.3:8081'
         GROUP_ID    = 'com.example'
